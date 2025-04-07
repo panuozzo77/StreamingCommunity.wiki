@@ -29,10 +29,13 @@ This project is built using Python, its libraries and ffmpeg.
 
 New to StreamingCommunity? Here's how to get up and running quickly:
 
-1.  **Prerequisites:** Ensure you have the necessary software installed.
+1.  **Installation:** Follow the one you're interested with:
+    *   [[Installation Guide - For Developers]] 
+	    * If you want to check out and working on the code, that's for you.
+    *   [[Installation Guide - For Users]] 
+	    * If you just want to use the product.
+2. **Requisites:** Ensure you have the necessary software installed.
     *   [[Prerequisites]]
-2.  **Installation:** Clone the repository and install dependencies.
-    *   [[Installation Guide]]
 3.  **Configuration:** Set up the required environment variables and configuration files.
     *   [[Configuration Guide]]
 4.  **Running the Project:** Start the application locally for development or testing.
@@ -61,6 +64,7 @@ Explore the documentation for specific parts of the project:
     *   [[Command Handling]]
     *   [**<<< Link to other specific feature/module pages you create, e.g., [[Analytics Module]], [[Moderation Tools]] >>>**]
 --->
+---
 ## How to Contribute
 
 We welcome contributions! Please read our guidelines before submitting changes:
@@ -76,11 +80,12 @@ Encountering issues? Check these resources:
 *   **[[Troubleshooting Guide]]**: Common problems and their solutions.
 *   **[[FAQs]]**: Frequently Asked Questions.
 
+---
+
 ## Resources
 
 *   **GitHub Repository:** [https://github.com/Arrowar/StreamingCommunity](https://github.com/Arrowar/StreamingCommunity)
 *   **Issue Tracker:** [https://github.com/Arrowar/StreamingCommunity/issues](https://github.com/Arrowar/StreamingCommunity/issues)
 *   **License:** [https://github.com/Arrowar/StreamingCommunity/blob/main/LICENSE](https://github.com/Arrowar/StreamingCommunity/blob/main/LICENSE)
-*   **Discord:**(https://discord.com/invite/8vV68UGRc7)
+*   **Discord:** [https://discord.com/invite/8vV68UGRc7](https://discord.com/invite/8vV68UGRc7)
 
----
