@@ -56,6 +56,24 @@ The application supports site-specific search options, allowing you to limit you
 
 > 💡 Run the application with `--help` to view a dynamically generated list of all available options based on the current configuration and supported sites.
 
+### Direct Download via Command Line Arguments
+StreamingCommunity now ALMOST (IN DEVELOPMENT) supports direct, non-interactive downloading of series episodes using command line arguments. This allows you to specify the series, site, season, and episodes to download without going through the interactive prompts.
+
+#### New Arguments for Direct Download
+
+| Argument          | Type   | Description                                                                                 | Required with `--download-series` |
+|-------------------|--------|---------------------------------------------------------------------------------------------|----------------------------------|
+| `--download-series`| string | Name of the series to download non-interactively                                           | Yes                              |
+| `--site`          | string | Site to download from (number corresponding to the site, e.g., `0` for StreamingCommunity)  | Yes                              |
+| `--index`         | string | Index inserted by the user (used to select the correct search result)                       | Yes                              |
+| `--dl-season`     | string | Season number or range to download (e.g., `1`, `1-3`, or `*` for all seasons)               | Yes                              |
+| `--dl-episodes`   | string | Episode number(s), range, or `*` (e.g., `5`, `4-6`, or `*` for all episodes)               | Yes                              |
+- The `--site` argument corresponds to the numeric site identifiers used within StreamingCommunity. For example, `0` typically refers to StreamingCommunity.
+- The `--index` argument should match the index number of the desired series result as displayed by the software.
+- You can specify ranges for seasons and episodes using hyphens (e.g., `1-3` means seasons 1 through 3).
+- Use `*` to indicate all seasons or episodes.
+- These arguments allow fully automated downloads without any interactive input.
+---
 ## Examples
 
 ### Basic Configuration Overrides
@@ -88,7 +106,10 @@ You can combine multiple options in a single command:
 ```bash
 python test_run.py --global -s "avengers" --default_video_worker 16 --specific_list_subtitles eng,ita --not_close true
 ```
-
+### Downloading 
+```
+python test_run.py --download-series "Star Wars - Andor" --site 0 --index 0 --dl-season 1 --dl-episodes 2-3
+```
 ## Getting Help
 
 To see all available options, use the help flag:
