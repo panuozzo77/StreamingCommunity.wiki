@@ -40,7 +40,21 @@ These arguments control the search behavior:
 
 ### Site-Specific Options
 
-The application dynamically generates arguments for each available site. These are displayed when you run the application with the `--help` flag.
+The application supports site-specific search options, allowing you to limit your query to a particular website. You can use either short or long versions of these arguments, depending on your preference. These options are passed directly to the search engine of the chosen site.
+
+| Short Option | Long Option                   |
+| ------------ | ----------------------------- |
+| `-ANI`       | `--animeworld_search`         |
+| `-ANI1`      | `--animeunity_search`         |
+| `-STR`       | `--streamingcommunity_search` |
+| `-STR1`      | `--streamingwatch_search`     |
+| `-RAI`       | `--raiplay_search`            |
+| `-DDL`       | `--ddlstreamitaly_search`     |
+| `-GUA`       | `--guardaserie_search`        |
+| `-ALT`       | `--altadefinizione_search`    |
+| `-133`       | `--1337xx_search`             |
+
+> 💡 Run the application with `--help` to view a dynamically generated list of all available options based on the current configuration and supported sites.
 
 ## Examples
 
