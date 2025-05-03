@@ -57,7 +57,7 @@ The application supports site-specific search options, allowing you to limit you
 > 💡 Run the application with `--help` to view a dynamically generated list of all available options based on the current configuration and supported sites.
 
 ### Direct Download via Command Line Arguments
-StreamingCommunity now ALMOST (IN DEVELOPMENT) supports direct, non-interactive downloading of series episodes using command line arguments. This allows you to specify the series, site, season, and episodes to download without going through the interactive prompts.
+StreamingCommunity now [since 05-03-2025] supports direct, non-interactive downloading of series episodes and films using command line arguments. This allows you to specify the series, site, season, and episodes to download without going through the interactive prompts.
 
 #### New Arguments for Direct Download
 
